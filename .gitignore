@@ -1,0 +1,22 @@
+# Unreal Engine generated files
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# IDE and local editor files
+.vs/
+.vscode/
+*.sln
+*.VC.db
+*.VC.opendb
+
+# Build artifacts
+*.pdb
+*.obj
+*.dll
+*.lib
+*.exp
+
+# Local backups
+Backup/
